@@ -1,5 +1,0 @@
-BASELINE: February 2022 to July 2026 (1,188 rows)
-UPLOAD: Select August 2026 and September 2026 PDFs together in Update Data.
-EXPECTED STAGING: 44 new circle-month rows; both reports should pass 110/110 checks.
-AFTER APPEND: Data ends September 2026. Retrain M+1, M+2 and M+3 models in Model Selection & Evaluation.
-FORECASTS: October (M+1), November (M+2), December (M+3) 2026.
